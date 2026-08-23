@@ -1,0 +1,45 @@
+{
+	"users":	[{
+			"userName":	"HarelMor",
+			"password":	"B2ff6r0v6rf10w!",
+			"role":	"IT-Manager",
+			"phoneNumber":	"054-7432984",
+			"email":	"harelmor@gmail.com"
+		}, {
+			"userName":	"RoeiLevi",
+			"password":	"RLo1234#^#&@1",
+			"role":	"QA-Tester",
+			"phoneNumber":	"052-2222222",
+			"email":	"roei12@gmail.com"
+		}, {
+			"userName":	"BeniOmer",
+			"password":	"BO1234a!@#$",
+			"role":	"Network-Engineer",
+			"phoneNumber":	"053-3974844",
+			"email":	"beniomer@gmail.com"
+		}, {
+			"userName":	"RossBing",
+			"password":	"RBg1234^#*@",
+			"role":	"UI-Designer",
+			"phoneNumber":	"053-3877373",
+			"email":	"rossbing@gmail.com"
+		}, {
+			"userName":	"DavidRosh",
+			"password":	"DRf38830&#2",
+			"role":	"Application-Developer",
+			"phoneNumber":	"052-3348744",
+			"email":	"davidrosh@gmail.com"
+		}, {
+			"userName":	"ChrisBrown",
+			"password":	"DfkjejKf3#*f2",
+			"role":	"Software-Engineer",
+			"phoneNumber":	"054-3858444",
+			"email":	"chrisbrown123@gmail.com"
+		}, {
+			"userName":	"BobMay",
+			"password":	"HAdddJ1^e^E2",
+			"role":	"Computer-Technician",
+			"phoneNumber":	"052-5373737",
+			"email":	"bobmay@gmail.com"
+		}]
+}
